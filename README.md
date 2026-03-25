@@ -129,7 +129,7 @@ Lumina-Dual/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/lumina-dual.git
+git clone https://github.com/Pranavgandhi1304/Lumina-Dual
 ```
 
 2. Open the folder
